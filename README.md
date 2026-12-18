@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Selfbook is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://selfbook.com
+Selfbook revolutionizes hotel bookings and payments from the inside out, offering a simple user experience for guests and hoteliers. It distributes private rates across high‑intent channels, leveraging AI‑driven search to expand direct distribution while maintaining brand control, security, and compliance.
+
+**Areas:** Company · Hotel · Payments · AI · Distribution
+
+## Selfbook on APIs.io
+
+Everything profiled for Selfbook is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/selfbook/](https://apis.io/providers/selfbook/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Selfbook Rest API](https://apis.io/apis/selfbook/selfbook-rest-api/) — The Rest API from Selfbook, for rest.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Selfbook Webhooks](https://apis.io/asyncapis/selfbook/selfbook-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Selfbook Agentic Access](https://apis.io/agentic-access/selfbook/selfbook-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [CreateReservationRequest](https://apis.io/schemas/selfbook/selfbook-create-reservation-request/)
+- [Destination](https://apis.io/schemas/selfbook/selfbook-destination/)
+- [Hotel](https://apis.io/schemas/selfbook/selfbook-hotel/)
+- [HotelSearchResult](https://apis.io/schemas/selfbook/selfbook-hotel-search-result/)
+- [Reservation](https://apis.io/schemas/selfbook/selfbook-reservation/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Selfbook Context](https://apis.io/jsonld/selfbook/selfbook-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Selfbook API Rules](https://apis.io/rules/selfbook/selfbook-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Selfbook Authentication](https://apis.io/security/selfbook/selfbook-authentication/)
+- [Selfbook Domain Security](https://apis.io/security/selfbook/selfbook-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://selfbook.com)
+- [Documentation](https://docs.selfbook.com/)
+- [Getting started](https://docs.selfbook.com/api-reference/introduction)
+- [API reference](https://docs.selfbook.com/changelog)
+- [Terms of service](https://selfbook.com/legal/terms-and-conditions)
+- [Privacy policy](https://selfbook.com/legal/privacy-policy)
+- [GitHub](https://github.com/Selfbook)
+- [Status](https://status.selfbook.com/)
+
+## API Evangelist rating
+
+**Kin Score 53.3** — developing · rubric 0.27.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 69.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 44.7 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 21.1 |
+
+**Agent readiness 49.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.8** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/selfbook/](https://apis.io/providers/selfbook/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Selfbook: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/selfbook/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
